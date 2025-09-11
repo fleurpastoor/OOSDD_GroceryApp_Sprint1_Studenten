@@ -10,9 +10,9 @@ namespace Grocery.Core.Data.Repositories
         {
             products = [
                 new Product(1, "Melk", 300),
-                new Product(1, "Kaas", 100),
-                new Product(1, "Brood", 400),
-                new Product(1, "Cornflakes", 0),
+                new Product(2, "Kaas", 100),
+                new Product(3, "Brood", 400),
+                new Product(4, "Cornflakes", 0),
 				];
         }
         public List<Product> GetAll()
